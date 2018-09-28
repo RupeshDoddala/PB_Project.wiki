@@ -31,7 +31,7 @@
 
 The output is [after removing hashtag data](https://github.com/RupeshDoddala/PB_Project/blob/master/Phase_1/twitter_hashtag_data.txt)
 
-->  Executed the word count example using the jar file consists of word count program.
+->  Executed the word count example using the jar file.
 
 -> The output is [Output in hadoop](https://github.com/RupeshDoddala/PB_Project/blob/master/Phase_1/twitter_wc.txt/part-r-00000)
 
@@ -44,7 +44,7 @@ The output is [after removing hashtag data](https://github.com/RupeshDoddala/PB_
 
 **->**  Scala was installed initially.
 
-**->**  The word count example was executed in the scala shell and gave output by dividing data into two batch file.
+**->**  The word count example was executed in the Spark shell and the output is driven into two files.
 
 [Output in spark #1](https://github.com/RupeshDoddala/PB_Project/blob/master/Phase_1/twitter_spark_out.txt/part-00000)
 
