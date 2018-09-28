@@ -17,11 +17,11 @@
 
 **Hadoop:**
 
-**->**  Initially retrieved the data from twitter data ("The targeted person is **Cristiano Ronaldo**") using an API called tweepy.
+**->**  Initially retrieved the data from twitter with key word **"Cristiano Ronaldo"** using an API called tweepy.
 
 [Tweepy API to retreive data](https://github.com/RupeshDoddala/PB_Project/blob/master/Phase_1/pb_project_inc1.py)
 
-**->**  The retrieved data was stored in a json file initially.
+**->**  The retrieved data was then stored in a json file initially.
 
 [Json file with twitter data](https://github.com/RupeshDoddala/PB_Project/blob/master/Phase_1/twitter_data.json)
 
@@ -31,9 +31,9 @@
 
 The output is [after removing hashtag data](https://github.com/RupeshDoddala/PB_Project/blob/master/Phase_1/twitter_hashtag_data.txt)
 
-->  Executed the word count example using the jar file.
+->  Executed the word count example using the existing jar file.
 
--> The output is [Output in hadoop](https://github.com/RupeshDoddala/PB_Project/blob/master/Phase_1/twitter_wc.txt/part-r-00000)
+->  **Output:** [Output in hadoop](https://github.com/RupeshDoddala/PB_Project/blob/master/Phase_1/twitter_wc.txt/part-r-00000)
 
 ->  [The log file for hadoop](https://github.com/RupeshDoddala/PB_Project/blob/master/Phase_1/hadoop-root-datanode-master.log)
 
