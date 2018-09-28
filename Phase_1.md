@@ -6,7 +6,7 @@
 
 **Id_2:** 16272957
 
-**Team mate 1:** Tejaswi Aya
+**Team mate 3:** Tejaswi Ayyadapu
 
 **Id_3:** 16278799
 
